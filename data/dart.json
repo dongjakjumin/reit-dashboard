@@ -3,8 +3,13 @@
     "current": {
       "short": 1364248103044,
       "long": 1738834065609,
+      "investment_property": 5239881105440,
+      "equity": 2042615906550,
+      "equity_owner": 1961439139427,
+      "nci": 81176767123,
       "total": 3103082168653,
       "liabilities": 3380432130620,
+      "assets": 5423048037170,
       "current_liabilities": 1421747538671,
       "noncurrent_liabilities": 1958684591949,
       "accounts": [
@@ -49,18 +54,18 @@
       "revenue": 80177490049,
       "end": "2026-06-30",
       "start": "2026-04-01",
-      "days": 91,
-      "assets": 5423048037170,
-      "investment_property": 5239881105440,
-      "equity": 2042615906550,
-      "equity_owner": 1961439139427,
-      "nci": 81176767123
+      "days": 91
     },
     "previous": {
       "short": 1243689893284,
       "long": 1860164927683,
+      "investment_property": 5232672201430,
+      "equity": 2025843564077,
+      "equity_owner": 1944679728461,
+      "nci": 81163835616,
       "total": 3103854820967,
       "liabilities": 3382988684641,
+      "assets": 5408832248718,
       "current_liabilities": 1318000437012,
       "noncurrent_liabilities": 2064988247629,
       "accounts": [
@@ -105,19 +110,38 @@
       "revenue": 63369239197,
       "end": "2026-03-31",
       "start": "2026-01-01",
-      "days": 90,
-      "assets": 5408832248718,
-      "investment_property": 5232672201430,
-      "equity": 2025843564077,
-      "equity_owner": 1944679728461,
-      "nci": 81163835616
+      "days": 90
     },
     "basis": "CFS",
     "rcept_no": "20260908000397",
     "dividends": [
       {
-        "end": "2025-03-31",
+        "end": "2024-03-31",
         "days": null,
+        "dps": 66,
+        "report": "20241204000311"
+      },
+      {
+        "end": "2024-06-30",
+        "days": 91,
+        "dps": 66,
+        "report": "20250312001045"
+      },
+      {
+        "end": "2024-09-30",
+        "days": 92,
+        "dps": 66,
+        "report": "20250611000555"
+      },
+      {
+        "end": "2024-12-31",
+        "days": 92,
+        "dps": 66,
+        "report": "20250922000291"
+      },
+      {
+        "end": "2025-03-31",
+        "days": 90,
         "dps": 70,
         "report": "20251210000536"
       },
@@ -156,15 +180,18 @@
     "trailing_dps": 268,
     "notes": [],
     "name": "SK리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01535150"
   },
   "330590": {
     "current": {
       "short": 955564487465,
       "long": 618702470098,
+      "investment_property": 2785956573481,
+      "equity": 1127725590182,
       "total": 1574266957563,
       "liabilities": 1744099876786,
+      "assets": 2871825466968,
       "current_liabilities": 982741431440,
       "noncurrent_liabilities": 761358445346,
       "accounts": [
@@ -194,16 +221,16 @@
       "revenue": 82109520073,
       "end": "2026-06-30",
       "start": "2026-01-01",
-      "days": 181,
-      "assets": 2871825466968,
-      "investment_property": 2785956573481,
-      "equity": 1127725590182
+      "days": 181
     },
     "previous": {
       "short": 603273619875,
       "long": 703746157814,
+      "investment_property": 2527222594740,
+      "equity": 1139498580374,
       "total": 1307019777689,
       "liabilities": 1454908461475,
+      "assets": 2594407041849,
       "current_liabilities": 621336979126,
       "noncurrent_liabilities": 833571482349,
       "accounts": [
@@ -233,17 +260,26 @@
       "revenue": 70879702538,
       "end": "2025-12-31",
       "start": "2025-07-01",
-      "days": 184,
-      "assets": 2594407041849,
-      "investment_property": 2527222594740,
-      "equity": 1139498580374
+      "days": 184
     },
     "basis": "OFS",
     "rcept_no": "20260921000222",
     "dividends": [
       {
-        "end": "2025-06-30",
+        "end": "2024-06-30",
         "days": null,
+        "dps": 103,
+        "report": "20250911000374"
+      },
+      {
+        "end": "2024-12-31",
+        "days": 184,
+        "dps": 112,
+        "report": "20260310002810"
+      },
+      {
+        "end": "2025-06-30",
+        "days": 181,
         "dps": 117,
         "report": "20260921000222"
       },
@@ -264,15 +300,18 @@
     "trailing_dps": 262,
     "notes": [],
     "name": "롯데리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01363818"
   },
   "451800": {
     "current": {
       "short": 40000000000,
       "long": 763419778907,
+      "investment_property": 1513037410823,
+      "equity": 689621773999,
       "total": 803419778907,
       "liabilities": 858860686436,
+      "assets": 1548482460435,
       "current_liabilities": 81437132444,
       "noncurrent_liabilities": 777423553992,
       "accounts": [
@@ -307,16 +346,16 @@
       "revenue": 54252839460,
       "end": "2026-04-30",
       "start": "2025-11-01",
-      "days": 181,
-      "assets": 1548482460435,
-      "investment_property": 1513037410823,
-      "equity": 689621773999
+      "days": 181
     },
     "previous": {
       "short": 39958042086,
       "long": 762287001673,
+      "investment_property": 1519272837301,
+      "equity": 696458021691,
       "total": 802245043759,
       "liabilities": 859399474936,
+      "assets": 1555857496627,
       "current_liabilities": 83006652378,
       "noncurrent_liabilities": 776392822558,
       "accounts": [
@@ -351,17 +390,26 @@
       "revenue": 52416442074,
       "end": "2025-10-31",
       "start": "2025-05-01",
-      "days": 184,
-      "assets": 1555857496627,
-      "investment_property": 1519272837301,
-      "equity": 696458021691
+      "days": 184
     },
     "basis": "OFS",
     "rcept_no": "20260713000432",
     "dividends": [
       {
-        "end": "2025-04-30",
+        "end": "2024-04-30",
         "days": null,
+        "dps": 157,
+        "report": "20250716000194"
+      },
+      {
+        "end": "2024-10-31",
+        "days": 184,
+        "dps": 158,
+        "report": "20260105000225"
+      },
+      {
+        "end": "2025-04-30",
+        "days": 181,
         "dps": 135,
         "report": "20260713000432"
       },
@@ -382,15 +430,19 @@
     "trailing_dps": 270,
     "notes": [],
     "name": "한화리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01669226"
   },
   "365550": {
     "current": {
       "short": 611558368945,
       "long": 939319382193,
+      "investment_property": 2416509835416,
+      "equity": 1137378956803,
+      "equity_owner": 1137378956803,
       "total": 1550877751138,
       "liabilities": 1623523252911,
+      "assets": 2760902209714,
       "current_liabilities": 640001544702,
       "noncurrent_liabilities": 983521708209,
       "accounts": [
@@ -425,17 +477,17 @@
       "revenue": 65606300402,
       "end": "2026-05-31",
       "start": "2025-12-01",
-      "days": 182,
-      "assets": 2760902209714,
-      "investment_property": 2416509835416,
-      "equity": 1137378956803,
-      "equity_owner": 1137378956803
+      "days": 182
     },
     "previous": {
       "short": 156770141523,
       "long": 1430191286763,
+      "investment_property": 2433793981472,
+      "equity": 1165201595965,
+      "equity_owner": 1165201595965,
       "total": 1586961428286,
       "liabilities": 1670571944339,
+      "assets": 2835773540304,
       "current_liabilities": 186471185667,
       "noncurrent_liabilities": 1484100758672,
       "accounts": [
@@ -470,18 +522,26 @@
       "revenue": 59557601618,
       "end": "2025-11-30",
       "start": "2025-06-01",
-      "days": 183,
-      "assets": 2835773540304,
-      "investment_property": 2433793981472,
-      "equity": 1165201595965,
-      "equity_owner": 1165201595965
+      "days": 183
     },
     "basis": "CFS",
     "rcept_no": "20260814004149",
     "dividends": [
       {
-        "end": "2025-05-31",
+        "end": "2024-05-31",
         "days": null,
+        "dps": 137,
+        "report": "20250819000256"
+      },
+      {
+        "end": "2024-11-30",
+        "days": 183,
+        "dps": 137,
+        "report": "20260213002140"
+      },
+      {
+        "end": "2025-05-31",
+        "days": 182,
         "dps": 137,
         "report": "20260814004149"
       },
@@ -502,20 +562,76 @@
     "trailing_dps": 278,
     "notes": [],
     "name": "ESR켄달스퀘어리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01437186"
   },
   "293940": {
     "current": {
+      "short": 1058630436136,
+      "long": 1156652605611,
+      "investment_property": 2984935744586,
+      "equity": 783484123296,
+      "equity_owner": 605872282617,
+      "nci": 177611840679,
+      "total": 2215283041747,
+      "liabilities": 2319684572606,
+      "assets": 3103168695902,
+      "current_liabilities": 1103587871188,
+      "noncurrent_liabilities": 1216096701418,
+      "accounts": [
+        {
+          "name": "단기 사채",
+          "amount": 80000000000,
+          "current": true
+        },
+        {
+          "name": "단기차입금(사채 제외)",
+          "amount": 0,
+          "current": true
+        },
+        {
+          "name": "유동성 장기차입금(사채 제외)",
+          "amount": 978630436136,
+          "current": true
+        },
+        {
+          "name": "장기차입금",
+          "amount": 1156652605611,
+          "current": false
+        }
+      ],
+      "cost": 47822939216,
+      "cost_name": "금융비용",
+      "interest": 42686267020,
+      "interest_source": "이자 지급액",
+      "interest_accounts": [
+        {
+          "name": "이자지급(영업)",
+          "account_id": "ifrs-full_InterestPaidClassifiedAsOperatingActivities",
+          "amount": 42686267020
+        }
+      ],
+      "op": 56099674005,
+      "revenue": 90065964602,
+      "end": "2026-09-30",
+      "start": "2026-04-01",
+      "days": 183
+    },
+    "previous": {
       "short": 1011240666849,
       "long": 1220388834990,
+      "investment_property": 2992851849272,
+      "equity": 801575051415,
+      "equity_owner": 623802487539,
+      "nci": 177772563876,
       "total": 2231629501839,
       "liabilities": 2330100250878,
+      "assets": 3131675302293,
       "current_liabilities": 1052515075969,
       "noncurrent_liabilities": 1277585174909,
       "accounts": [
         {
-          "name": "유동성사채",
+          "name": "단기 사채",
           "amount": 98000000000,
           "current": true
         },
@@ -550,70 +666,26 @@
       "revenue": 85330922743,
       "end": "2026-03-31",
       "start": "2025-10-01",
-      "days": 182,
-      "assets": 3131675302293,
-      "investment_property": 2992851849272,
-      "equity": 801575051415,
-      "equity_owner": 623802487539,
-      "nci": 177772563876
-    },
-    "previous": {
-      "short": 1088412686107,
-      "long": 1142157989321,
-      "total": 2230570675428,
-      "liabilities": 2330978618338,
-      "current_liabilities": 1126079172591,
-      "noncurrent_liabilities": 1204899445747,
-      "accounts": [
-        {
-          "name": "유동성사채",
-          "amount": 98000000000,
-          "current": true
-        },
-        {
-          "name": "단기차입금(사채 제외)",
-          "amount": 72000000000,
-          "current": true
-        },
-        {
-          "name": "유동성 장기차입금(사채 제외)",
-          "amount": 918412686107,
-          "current": true
-        },
-        {
-          "name": "장기차입금",
-          "amount": 1142157989321,
-          "current": false
-        }
-      ],
-      "cost": 41300691972,
-      "cost_name": "금융비용",
-      "interest": 38138098868,
-      "interest_source": "이자 지급액",
-      "interest_accounts": [
-        {
-          "name": "이자지급(영업)",
-          "account_id": "ifrs-full_InterestPaidClassifiedAsOperatingActivities",
-          "amount": 38138098868
-        }
-      ],
-      "op": 51085925770,
-      "revenue": 82852115221,
-      "end": "2025-09-30",
-      "start": "2025-04-01",
-      "days": 183,
-      "assets": 3144917104161,
-      "investment_property": 3001204099366,
-      "equity": 813938485823,
-      "equity_owner": 635378526920,
-      "nci": 178559958903
+      "days": 182
     },
     "basis": "CFS",
-    "rcept_no": "20260528000669",
+    "rcept_no": "20261127001270",
     "dividends": [
       {
-        "end": "2025-03-31",
+        "end": "2024-03-31",
         "days": null,
+        "dps": 642,
+        "report": "20250611000550"
+      },
+      {
+        "end": "2024-09-30",
+        "days": 183,
+        "dps": 175,
+        "report": "20251202000364"
+      },
+      {
+        "end": "2025-03-31",
+        "days": 182,
         "dps": 173,
         "report": "20260528000669"
       },
@@ -621,28 +693,37 @@
         "end": "2025-09-30",
         "days": 183,
         "dps": 179,
-        "report": "20260528000669"
+        "report": "20261127001270"
       },
       {
         "end": "2026-03-31",
         "days": 182,
         "dps": 182,
-        "report": "20260528000669"
+        "report": "20261127001270"
+      },
+      {
+        "end": "2026-09-30",
+        "days": 183,
+        "dps": 184,
+        "report": "20261127001270"
       }
     ],
-    "dividend_end": "2026-03-31",
-    "trailing_dps": 361,
+    "dividend_end": "2026-09-30",
+    "trailing_dps": 366,
     "notes": [],
     "name": "신한알파리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01276594"
   },
   "448730": {
     "current": {
       "short": 429858958552,
       "long": 199467094010,
+      "investment_property": 1045626169808,
+      "equity": 398249710726,
       "total": 629326052562,
       "liabilities": 670516806303,
+      "assets": 1068766517029,
       "current_liabilities": 438118800742,
       "noncurrent_liabilities": 232398005561,
       "accounts": [
@@ -672,16 +753,16 @@
       "revenue": 15129362534,
       "end": "2026-07-31",
       "start": "2026-05-01",
-      "days": 92,
-      "assets": 1068766517029,
-      "investment_property": 1045626169808,
-      "equity": 398249710726
+      "days": 92
     },
     "previous": {
       "short": 429625498696,
       "long": 199370796642,
+      "investment_property": 1047215904206,
+      "equity": 401605551608,
       "total": 628996295338,
       "liabilities": 669740350605,
+      "assets": 1071345902213,
       "current_liabilities": 441172255104,
       "noncurrent_liabilities": 228568095501,
       "accounts": [
@@ -711,17 +792,38 @@
       "revenue": 13389131745,
       "end": "2026-04-30",
       "start": "2026-02-01",
-      "days": 89,
-      "assets": 1071345902213,
-      "investment_property": 1047215904206,
-      "equity": 401605551608
+      "days": 89
     },
     "basis": "OFS",
     "rcept_no": "20261007000407",
     "dividends": [
       {
-        "end": "2025-01-31",
+        "end": "2024-01-31",
         "days": null,
+        "dps": 72,
+        "report": "20241022000330"
+      },
+      {
+        "end": "2024-04-30",
+        "days": 90,
+        "dps": 71,
+        "report": "20250108000357"
+      },
+      {
+        "end": "2024-07-31",
+        "days": 92,
+        "dps": 65,
+        "report": "20250414001082"
+      },
+      {
+        "end": "2024-10-31",
+        "days": 92,
+        "dps": 66,
+        "report": "20250710000299"
+      },
+      {
+        "end": "2025-01-31",
+        "days": 92,
         "dps": 73,
         "report": "20251002000153"
       },
@@ -766,15 +868,20 @@
     "trailing_dps": 276,
     "notes": [],
     "name": "삼성FN리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01688896"
   },
   "357120": {
     "current": {
       "short": 173072488822,
       "long": 1005711577380,
+      "investment_property": 1706846249580,
+      "equity": 590751839852,
+      "equity_owner": 472415556250,
+      "nci": 118336283602,
       "total": 1178784066202,
       "liabilities": 1308499738087,
+      "assets": 1899251577939,
       "current_liabilities": 198928866149,
       "noncurrent_liabilities": 1109570871938,
       "accounts": [
@@ -829,18 +936,18 @@
       "revenue": 38099240867,
       "end": "2026-05-31",
       "start": "2025-12-01",
-      "days": 182,
-      "assets": 1899251577939,
-      "investment_property": 1706846249580,
-      "equity": 590751839852,
-      "equity_owner": 472415556250,
-      "nci": 118336283602
+      "days": 182
     },
     "previous": {
       "short": 43861898924,
       "long": 668089666422,
+      "investment_property": 1160713003462,
+      "equity": 480457433054,
+      "equity_owner": 480457433054,
+      "nci": 0,
       "total": 711951565346,
       "liabilities": 807665888748,
+      "assets": 1288123321802,
       "current_liabilities": 58347528127,
       "noncurrent_liabilities": 749318360621,
       "accounts": [
@@ -895,19 +1002,26 @@
       "revenue": 38554129732,
       "end": "2025-11-30",
       "start": "2025-06-01",
-      "days": 183,
-      "assets": 1288123321802,
-      "investment_property": 1160713003462,
-      "equity": 480457433054,
-      "equity_owner": 480457433054,
-      "nci": 0
+      "days": 183
     },
     "basis": "CFS",
     "rcept_no": "20260814004147",
     "dividends": [
       {
-        "end": "2025-05-31",
+        "end": "2024-05-31",
         "days": null,
+        "dps": 168,
+        "report": "20250813000857"
+      },
+      {
+        "end": "2024-11-30",
+        "days": 183,
+        "dps": 249,
+        "report": "20260213001848"
+      },
+      {
+        "end": "2025-05-31",
+        "days": 182,
         "dps": 163,
         "report": "20260814004147"
       },
@@ -928,15 +1042,20 @@
     "trailing_dps": 327,
     "notes": [],
     "name": "코람코라이프인프라리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01430475"
   },
   "348950": {
     "current": {
       "short": 464849013530,
       "long": 950637143791,
+      "investment_property": 2381169789000,
+      "equity": 1063488005021,
+      "equity_owner": 1063366198541,
+      "nci": 121806480,
       "total": 1415486157321,
       "liabilities": 1701332851504,
+      "assets": 2764820856525,
       "current_liabilities": 556286131309,
       "noncurrent_liabilities": 1145046720195,
       "accounts": [
@@ -991,18 +1110,18 @@
       "revenue": 87526227960,
       "end": "2026-06-30",
       "start": "2026-01-01",
-      "days": 181,
-      "assets": 2764820856525,
-      "investment_property": 2381169789000,
-      "equity": 1063488005021,
-      "equity_owner": 1063366198541,
-      "nci": 121806480
+      "days": 181
     },
     "previous": {
       "short": 242739882687,
       "long": 1130389712739,
+      "investment_property": 2279262012000,
+      "equity": 1188833577590,
+      "equity_owner": 1188711771110,
+      "nci": 121806480,
       "total": 1373129595426,
       "liabilities": 1561897449949,
+      "assets": 2750731027539,
       "current_liabilities": 382093598255,
       "noncurrent_liabilities": 1179803851694,
       "accounts": [
@@ -1057,19 +1176,26 @@
       "revenue": 72166270260,
       "end": "2025-12-31",
       "start": "2025-07-01",
-      "days": 184,
-      "assets": 2750731027539,
-      "investment_property": 2279262012000,
-      "equity": 1188833577590,
-      "equity_owner": 1188711771110,
-      "nci": 121806480
+      "days": 184
     },
     "basis": "CFS",
     "rcept_no": "20260930000867",
     "dividends": [
       {
-        "end": "2025-06-30",
+        "end": "2024-06-30",
         "days": null,
+        "dps": 195,
+        "report": "20250922000269"
+      },
+      {
+        "end": "2024-12-31",
+        "days": 184,
+        "dps": 195,
+        "report": "20260323001319"
+      },
+      {
+        "end": "2025-06-30",
+        "days": 181,
         "dps": 115,
         "report": "20260930000867"
       },
@@ -1090,15 +1216,20 @@
     "trailing_dps": null,
     "notes": [],
     "name": "제이알글로벌리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01415892"
   },
   "0030R0": {
     "current": {
       "short": 404305116919,
       "long": 0,
+      "investment_property": 692475518495,
+      "equity": 285352573375,
+      "equity_owner": 285352573375,
+      "nci": 0,
       "total": 404305116919,
       "liabilities": 431263672915,
+      "assets": 716616246290,
       "current_liabilities": 408684051459,
       "noncurrent_liabilities": 22579621456,
       "accounts": [
@@ -1128,18 +1259,18 @@
       "revenue": 8826268780,
       "end": "2026-08-31",
       "start": "2026-06-01",
-      "days": 92,
-      "assets": 716616246290,
-      "investment_property": 692475518495,
-      "equity": 285352573375,
-      "equity_owner": 285352573375,
-      "nci": 0
+      "days": 92
     },
     "previous": {
       "short": 403303937818,
       "long": 0,
+      "investment_property": 693287685800,
+      "equity": 287787466086,
+      "equity_owner": 287787466086,
+      "nci": 0,
       "total": 403303937818,
       "liabilities": 430148952452,
+      "assets": 717936418538,
       "current_liabilities": 407547005437,
       "noncurrent_liabilities": 22601947015,
       "accounts": [
@@ -1169,12 +1300,7 @@
       "revenue": 8368056710,
       "end": "2026-05-31",
       "start": "2026-03-01",
-      "days": 92,
-      "assets": 717936418538,
-      "investment_property": 693287685800,
-      "equity": 287787466086,
-      "equity_owner": 287787466086,
-      "nci": 0
+      "days": 92
     },
     "basis": "CFS",
     "rcept_no": "20261110000451",
@@ -1220,15 +1346,20 @@
     "trailing_dps": 292,
     "notes": [],
     "name": "대신밸류리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01885222"
   },
   "404990": {
     "current": {
       "short": 421356238407,
       "long": 201464699453,
+      "investment_property": 983933561309,
+      "equity": 377274585935,
+      "equity_owner": 277635427543,
+      "nci": 99639158392,
       "total": 622820937860,
       "liabilities": 701805045179,
+      "assets": 1079079631114,
       "current_liabilities": 462301858184,
       "noncurrent_liabilities": 239503186995,
       "accounts": [
@@ -1268,18 +1399,18 @@
       "revenue": 57199784666,
       "end": "2026-06-30",
       "start": "2026-01-01",
-      "days": 181,
-      "assets": 1079079631114,
-      "investment_property": 983933561309,
-      "equity": 377274585935,
-      "equity_owner": 277635427543,
-      "nci": 99639158392
+      "days": 181
     },
     "previous": {
       "short": 466649791280,
       "long": 192914388518,
+      "investment_property": 989413618140,
+      "equity": 352658996987,
+      "equity_owner": 252955198868,
+      "nci": 99703798119,
       "total": 659564179798,
       "liabilities": 737585615698,
+      "assets": 1090244612685,
       "current_liabilities": 506046046352,
       "noncurrent_liabilities": 231539569346,
       "accounts": [
@@ -1319,19 +1450,26 @@
       "revenue": 32077312593,
       "end": "2025-12-31",
       "start": "2025-07-01",
-      "days": 184,
-      "assets": 1090244612685,
-      "investment_property": 989413618140,
-      "equity": 352658996987,
-      "equity_owner": 252955198868,
-      "nci": 99703798119
+      "days": 184
     },
     "basis": "CFS",
     "rcept_no": "20260831001328",
     "dividends": [
       {
-        "end": "2025-06-30",
+        "end": "2024-06-30",
         "days": null,
+        "dps": 118,
+        "report": "20250910000615"
+      },
+      {
+        "end": "2024-12-31",
+        "days": 184,
+        "dps": 130,
+        "report": "20260311004170"
+      },
+      {
+        "end": "2025-06-30",
+        "days": 181,
         "dps": 130,
         "report": "20260831001328"
       },
@@ -1352,15 +1490,19 @@
     "trailing_dps": 268,
     "notes": [],
     "name": "신한서부티엔디리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01436558"
   },
   "334890": {
     "current": {
       "short": 196107726030,
       "long": 0,
+      "equity": 446167834116,
+      "equity_owner": 445942073227,
+      "nci": 225760889,
       "total": 196107726030,
       "liabilities": 201256227217,
+      "assets": 647424061333,
       "current_liabilities": 200127294217,
       "noncurrent_liabilities": 1128933000,
       "accounts": [
@@ -1385,17 +1527,17 @@
       "revenue": 16533823694,
       "end": "2026-08-31",
       "start": "2026-03-01",
-      "days": 184,
-      "assets": 647424061333,
-      "equity": 446167834116,
-      "equity_owner": 445942073227,
-      "nci": 225760889
+      "days": 184
     },
     "previous": {
       "short": 128635890412,
       "long": 0,
+      "equity": 449477737527,
+      "equity_owner": 449239400473,
+      "nci": 238337054,
       "total": 128635890412,
       "liabilities": 133669136705,
+      "assets": 583146874232,
       "current_liabilities": 132540203705,
       "noncurrent_liabilities": 1128933000,
       "accounts": [
@@ -1420,18 +1562,26 @@
       "revenue": 21187971544,
       "end": "2026-02-28",
       "start": "2025-09-01",
-      "days": 181,
-      "assets": 583146874232,
-      "equity": 449477737527,
-      "equity_owner": 449239400473,
-      "nci": 238337054
+      "days": 181
     },
     "basis": "CFS",
     "rcept_no": "20261119000420",
     "dividends": [
       {
-        "end": "2025-02-28",
+        "end": "2024-02-29",
         "days": null,
+        "dps": 211,
+        "report": "20250522000350"
+      },
+      {
+        "end": "2024-08-31",
+        "days": 184,
+        "dps": 612,
+        "report": "20251120000578"
+      },
+      {
+        "end": "2025-02-28",
+        "days": 181,
         "dps": 173,
         "report": "20260521000682"
       },
@@ -1456,17 +1606,25 @@
     ],
     "dividend_end": "2026-08-31",
     "trailing_dps": 321,
-    "notes": [],
+    "notes": [
+      "20240523000442 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
+      "20241121000504 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리"
+    ],
     "name": "이지스밸류플러스리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01394377"
   },
   "088260": {
     "current": {
       "short": 428270917469,
       "long": 0,
+      "investment_property": 643681156283,
+      "equity": 210472433424,
+      "equity_owner": 210472433424,
+      "nci": 0,
       "total": 428270917469,
       "liabilities": 455432314923,
+      "assets": 665904748347,
       "current_liabilities": 434617032119,
       "noncurrent_liabilities": 20815282804,
       "accounts": [
@@ -1501,18 +1659,18 @@
       "revenue": 23340504029,
       "end": "2026-06-30",
       "start": "2026-01-01",
-      "days": 181,
-      "assets": 665904748347,
-      "investment_property": 643681156283,
-      "equity": 210472433424,
-      "equity_owner": 210472433424,
-      "nci": 0
+      "days": 181
     },
     "previous": {
       "short": 0,
       "long": 427264408251,
+      "investment_property": 647982105407,
+      "equity": 214927616944,
+      "equity_owner": 214927616944,
+      "nci": 0,
       "total": 427264408251,
       "liabilities": 454613615035,
+      "assets": 669541231979,
       "current_liabilities": 6424581663,
       "noncurrent_liabilities": 448189033372,
       "accounts": [
@@ -1547,19 +1705,26 @@
       "revenue": 23218505054,
       "end": "2025-12-31",
       "start": "2025-07-01",
-      "days": 184,
-      "assets": 669541231979,
-      "investment_property": 647982105407,
-      "equity": 214927616944,
-      "equity_owner": 214927616944,
-      "nci": 0
+      "days": 184
     },
     "basis": "CFS",
     "rcept_no": "20260908000319",
     "dividends": [
       {
-        "end": "2025-06-30",
+        "end": "2024-06-30",
         "days": null,
+        "dps": 186,
+        "report": "20250910000587"
+      },
+      {
+        "end": "2024-12-31",
+        "days": 184,
+        "dps": 176,
+        "report": "20260608000343"
+      },
+      {
+        "end": "2025-06-30",
+        "days": 181,
         "dps": 173,
         "report": "20260908000319"
       },
@@ -1582,15 +1747,20 @@
       "2025-06-30 배당 20260608000343 174 → 20260908000319 173원"
     ],
     "name": "이리츠코크렙",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "00544452"
   },
   "432320": {
     "current": {
       "short": 574529130187,
       "long": 164412188950,
+      "investment_property": 801984333280,
+      "equity": 259098053884,
+      "equity_owner": 259098053884,
+      "nci": 0,
       "total": 738941319137,
       "liabilities": 794483236257,
+      "assets": 1053581290141,
       "current_liabilities": 607564928389,
       "noncurrent_liabilities": 186918307868,
       "accounts": [
@@ -1635,18 +1805,18 @@
       "revenue": 35595970178,
       "end": "2026-07-31",
       "start": "2026-02-01",
-      "days": 181,
-      "assets": 1053581290141,
-      "investment_property": 801984333280,
-      "equity": 259098053884,
-      "equity_owner": 259098053884,
-      "nci": 0
+      "days": 181
     },
     "previous": {
       "short": 662263119143,
       "long": 144339484928,
+      "investment_property": 853656980425,
+      "equity": 195777417344,
+      "equity_owner": 195777417344,
+      "nci": 0,
       "total": 806602604071,
       "liabilities": 889680862791,
+      "assets": 1085458280135,
       "current_liabilities": 713486084597,
       "noncurrent_liabilities": 176194778194,
       "accounts": [
@@ -1691,19 +1861,26 @@
       "revenue": 32357935534,
       "end": "2026-01-31",
       "start": "2025-08-01",
-      "days": 184,
-      "assets": 1085458280135,
-      "investment_property": 853656980425,
-      "equity": 195777417344,
-      "equity_owner": 195777417344,
-      "nci": 0
+      "days": 184
     },
     "basis": "CFS",
     "rcept_no": "20261022000450",
     "dividends": [
       {
-        "end": "2025-01-31",
+        "end": "2024-01-31",
         "days": null,
+        "dps": 188,
+        "report": "20250417000094"
+      },
+      {
+        "end": "2024-07-31",
+        "days": 182,
+        "dps": 170,
+        "report": "20251024000148"
+      },
+      {
+        "end": "2025-01-31",
+        "days": 184,
         "dps": 180,
         "report": "20260512000411"
       },
@@ -1728,17 +1905,24 @@
     ],
     "dividend_end": "2026-07-31",
     "trailing_dps": 260,
-    "notes": [],
+    "notes": [
+      "2024-07-31 배당 20250417000094 188 → 20251024000148 170원"
+    ],
     "name": "KB스타리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01622720"
   },
   "377190": {
     "current": {
       "short": 318763391470,
       "long": 354150639560,
+      "investment_property": 355990220823,
+      "equity": 359434909055,
+      "equity_owner": 365248422592,
+      "nci": -5813513537,
       "total": 672914031030,
       "liabilities": 703005610101,
+      "assets": 1062440519156,
       "current_liabilities": 325951758253,
       "noncurrent_liabilities": 377053851848,
       "accounts": [
@@ -1773,18 +1957,18 @@
       "revenue": 29764634888,
       "end": "2026-03-31",
       "start": "2025-10-01",
-      "days": 182,
-      "assets": 1062440519156,
-      "investment_property": 355990220823,
-      "equity": 359434909055,
-      "equity_owner": 365248422592,
-      "nci": -5813513537
+      "days": 182
     },
     "previous": {
       "short": 201161289227,
       "long": 449914023712,
+      "investment_property": 902509735310,
+      "equity": 363056337768,
+      "equity_owner": 367398114609,
+      "nci": -4341776841,
       "total": 651075312939,
       "liabilities": 679202284475,
+      "assets": 1042258622243,
       "current_liabilities": 209826459221,
       "noncurrent_liabilities": 469375825254,
       "accounts": [
@@ -1819,19 +2003,26 @@
       "revenue": 26345572257,
       "end": "2025-09-30",
       "start": "2025-04-01",
-      "days": 183,
-      "assets": 1042258622243,
-      "investment_property": 902509735310,
-      "equity": 363056337768,
-      "equity_owner": 367398114609,
-      "nci": -4341776841
+      "days": 183
     },
     "basis": "CFS",
     "rcept_no": "20260602000529",
     "dividends": [
       {
-        "end": "2025-03-31",
+        "end": "2024-03-31",
         "days": null,
+        "dps": 138,
+        "report": "20250602001275"
+      },
+      {
+        "end": "2024-09-30",
+        "days": 183,
+        "dps": 139,
+        "report": "20251205000436"
+      },
+      {
+        "end": "2025-03-31",
+        "days": 182,
         "dps": 126,
         "report": "20260602000529"
       },
@@ -1852,15 +2043,20 @@
     "trailing_dps": 240,
     "notes": [],
     "name": "디앤디플랫폼리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01475609"
   },
   "400760": {
     "current": {
       "short": 392919834994,
       "long": 286400668706,
+      "investment_property": 844243553328,
+      "equity": 191733334704,
+      "equity_owner": 191320439203,
+      "nci": 412895501,
       "total": 679320503700,
       "liabilities": 728494821310,
+      "assets": 920228156014,
       "current_liabilities": 404802393976,
       "noncurrent_liabilities": 323692427334,
       "accounts": [
@@ -1900,18 +2096,18 @@
       "revenue": 26641640054,
       "end": "2026-06-30",
       "start": "2026-01-01",
-      "days": 181,
-      "assets": 920228156014,
-      "investment_property": 844243553328,
-      "equity": 191733334704,
-      "equity_owner": 191320439203,
-      "nci": 412895501
+      "days": 181
     },
     "previous": {
       "short": 149051423385,
       "long": 532400796985,
+      "investment_property": 847939564260,
+      "equity": 201841510292,
+      "equity_owner": 201417674444,
+      "nci": 423835848,
       "total": 681452220370,
       "liabilities": 726925087031,
+      "assets": 928766597323,
       "current_liabilities": 158716743026,
       "noncurrent_liabilities": 568208344005,
       "accounts": [
@@ -1951,19 +2147,26 @@
       "revenue": 27889483783,
       "end": "2025-12-31",
       "start": "2025-07-01",
-      "days": 184,
-      "assets": 928766597323,
-      "investment_property": 847939564260,
-      "equity": 201841510292,
-      "equity_owner": 201417674444,
-      "nci": 423835848
+      "days": 184
     },
     "basis": "CFS",
     "rcept_no": "20260911000433",
     "dividends": [
       {
-        "end": "2025-06-30",
+        "end": "2024-06-30",
         "days": null,
+        "dps": 140,
+        "report": "20250915000322"
+      },
+      {
+        "end": "2024-12-31",
+        "days": 184,
+        "dps": 200,
+        "report": "20260316001128"
+      },
+      {
+        "end": "2025-06-30",
+        "days": 181,
         "dps": 170,
         "report": "20260911000433"
       },
@@ -1984,15 +2187,19 @@
     "trailing_dps": 300,
     "notes": [],
     "name": "NH올원리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01480780"
   },
   "350520": {
     "current": {
       "short": 49809485413,
       "long": 89636328087,
+      "equity": 332743630303,
+      "equity_owner": 332743630303,
+      "nci": 0,
       "total": 139445813500,
       "liabilities": 140237108415,
+      "assets": 472980738718,
       "current_liabilities": 50600780328,
       "noncurrent_liabilities": 89636328087,
       "accounts": [
@@ -2022,17 +2229,17 @@
       "revenue": 23594361108,
       "end": "2026-06-30",
       "start": "2026-01-01",
-      "days": 181,
-      "assets": 472980738718,
-      "equity": 332743630303,
-      "equity_owner": 332743630303,
-      "nci": 0
+      "days": 181
     },
     "previous": {
       "short": 96582404818,
       "long": 0,
+      "equity": 318627257285,
+      "equity_owner": 318627257285,
+      "nci": 0,
       "total": 96582404818,
       "liabilities": 96781243325,
+      "assets": 415408500610,
       "current_liabilities": 96781243325,
       "noncurrent_liabilities": 0,
       "accounts": [
@@ -2062,18 +2269,26 @@
       "revenue": 16512932058,
       "end": "2025-12-31",
       "start": "2025-07-01",
-      "days": 184,
-      "assets": 415408500610,
-      "equity": 318627257285,
-      "equity_owner": 318627257285,
-      "nci": 0
+      "days": 184
     },
     "basis": "CFS",
     "rcept_no": "20260911000326",
     "dividends": [
       {
-        "end": "2025-06-30",
+        "end": "2024-06-30",
         "days": null,
+        "dps": 150,
+        "report": "20250922000198"
+      },
+      {
+        "end": "2024-12-31",
+        "days": 184,
+        "dps": 150,
+        "report": "20260320000738"
+      },
+      {
+        "end": "2025-06-30",
+        "days": 181,
         "dps": 150,
         "report": "20260911000326"
       },
@@ -2094,7 +2309,7 @@
     "trailing_dps": 300,
     "notes": [],
     "name": "이지스레지던스리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01436628"
   },
   "417310": {
@@ -2223,8 +2438,10 @@
     "current": {
       "short": 0,
       "long": 0,
+      "equity": 108427229725,
       "total": 0,
       "liabilities": 3113186658,
+      "assets": 111540416383,
       "current_liabilities": 3113186658,
       "noncurrent_liabilities": 0,
       "accounts": [],
@@ -2237,15 +2454,15 @@
       "revenue": 13396826025,
       "end": "2026-05-31",
       "start": "2025-12-01",
-      "days": 182,
-      "assets": 111540416383,
-      "equity": 108427229725
+      "days": 182
     },
     "previous": {
       "short": 0,
       "long": 0,
+      "equity": 109529815298,
       "total": 0,
       "liabilities": 295861218,
+      "assets": 109825676516,
       "current_liabilities": 295861218,
       "noncurrent_liabilities": 0,
       "accounts": [],
@@ -2258,16 +2475,26 @@
       "revenue": 3979315609,
       "end": "2025-11-30",
       "start": "2025-06-01",
-      "days": 183,
-      "assets": 109825676516,
-      "equity": 109529815298
+      "days": 183
     },
     "basis": "OFS",
     "rcept_no": "20260812000759",
     "dividends": [
       {
-        "end": "2025-05-31",
+        "end": "2024-05-31",
         "days": null,
+        "dps": 140,
+        "report": "20250813001421"
+      },
+      {
+        "end": "2024-11-30",
+        "days": 183,
+        "dps": 518,
+        "report": "20260211001059"
+      },
+      {
+        "end": "2025-05-31",
+        "days": 182,
         "dps": 126,
         "report": "20260812000759"
       },
@@ -2287,20 +2514,27 @@
     "dividend_end": "2026-05-31",
     "trailing_dps": 1462,
     "notes": [
+      "20240813001318 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
+      "20250214002376 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
       "20250813001421 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
       "20260211001059 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
       "20260812000759 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리"
     ],
     "name": "NH프라임리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01391033"
   },
   "145270": {
     "current": {
       "short": 58663000000,
       "long": 23600000000,
+      "investment_property": 182984662560,
+      "equity": 106199635523,
+      "equity_owner": 104657649374,
+      "nci": 1541986149,
       "total": 82263000000,
       "liabilities": 109581000167,
+      "assets": 215780635690,
       "current_liabilities": 61158779487,
       "noncurrent_liabilities": 48422220680,
       "accounts": [
@@ -2334,19 +2568,19 @@
       "op": 10622570321,
       "revenue": 15083145031,
       "end": "2025-12-31",
-      "start": null,
-      "days": null,
-      "assets": 215780635690,
-      "investment_property": 182984662560,
-      "equity": 106199635523,
-      "equity_owner": 104657649374,
-      "nci": 1541986149
+      "start": "2025-01-01",
+      "days": 365
     },
     "previous": {
       "short": 77200000000,
       "long": 0,
+      "investment_property": 168815439100,
+      "equity": 103513903208,
+      "equity_owner": 102263251505,
+      "nci": 1250651703,
       "total": 77200000000,
       "liabilities": 101535014697,
+      "assets": 205048917905,
       "current_liabilities": 81468213181,
       "noncurrent_liabilities": 20066801516,
       "accounts": [
@@ -2381,36 +2615,40 @@
       "revenue": 12087791146,
       "end": null,
       "start": null,
-      "days": null,
-      "assets": 205048917905,
-      "investment_property": 168815439100,
-      "equity": 103513903208,
-      "equity_owner": 102263251505,
-      "nci": 1250651703
+      "days": null
     },
     "basis": "CFS",
     "rcept_no": "20260312001183",
     "dividends": [
       {
-        "end": "2025-12-31",
+        "end": "2024-12-31",
         "days": null,
+        "dps": 68,
+        "report": "20260312001183"
+      },
+      {
+        "end": "2025-12-31",
+        "days": 365,
         "dps": 50,
         "report": "20260312001183"
       }
     ],
     "dividend_end": "2025-12-31",
-    "trailing_dps": null,
+    "trailing_dps": 50,
     "notes": [],
     "name": "케이탑리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "00861076"
   },
   "357250": {
     "current": {
       "short": 0,
       "long": 153825996609,
+      "investment_property": 272570145544,
+      "equity": 94184861467,
       "total": 153825996609,
       "liabilities": 204975291370,
+      "assets": 299160152837,
       "current_liabilities": 2839911906,
       "noncurrent_liabilities": 202135379464,
       "accounts": [
@@ -2435,16 +2673,16 @@
       "revenue": 6929894065,
       "end": "2026-05-31",
       "start": "2025-12-01",
-      "days": 182,
-      "assets": 299160152837,
-      "investment_property": 272570145544,
-      "equity": 94184861467
+      "days": 182
     },
     "previous": {
       "short": 0,
       "long": 153780734797,
+      "investment_property": 274255710108,
+      "equity": 96094016698,
       "total": 153780734797,
       "liabilities": 204904536197,
+      "assets": 300998552895,
       "current_liabilities": 2790121474,
       "noncurrent_liabilities": 202114414723,
       "accounts": [
@@ -2469,17 +2707,26 @@
       "revenue": 6921621130,
       "end": "2025-11-30",
       "start": "2025-06-01",
-      "days": 183,
-      "assets": 300998552895,
-      "investment_property": 274255710108,
-      "equity": 96094016698
+      "days": 183
     },
     "basis": "OFS",
     "rcept_no": "20260819000222",
     "dividends": [
       {
-        "end": "2025-05-31",
+        "end": "2024-05-31",
         "days": null,
+        "dps": 152,
+        "report": "20250820000145"
+      },
+      {
+        "end": "2024-11-30",
+        "days": 183,
+        "dps": 132,
+        "report": "20260213000342"
+      },
+      {
+        "end": "2025-05-31",
+        "days": 182,
         "dps": 137,
         "report": "20260819000222"
       },
@@ -2499,20 +2746,26 @@
     "dividend_end": "2026-05-31",
     "trailing_dps": 232,
     "notes": [
+      "20240820000114 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
+      "20250220001436 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
       "20250820000145 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
       "20260213000342 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리",
       "20260819000222 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리"
     ],
     "name": "미래에셋맵스리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01437292"
   },
   "481850": {
     "current": {
       "short": 18231020000,
       "long": 0,
+      "equity": 117330495404,
+      "equity_owner": 96563570483,
+      "nci": 20766924921,
       "total": 18231020000,
       "liabilities": 20562986109,
+      "assets": 137893481513,
       "current_liabilities": 20562986109,
       "noncurrent_liabilities": 0,
       "accounts": [
@@ -2542,17 +2795,17 @@
       "revenue": 2573137811,
       "end": "2026-08-31",
       "start": "2026-03-01",
-      "days": 184,
-      "assets": 137893481513,
-      "equity": 117330495404,
-      "equity_owner": 96563570483,
-      "nci": 20766924921
+      "days": 184
     },
     "previous": {
       "short": 0,
       "long": 13786020000,
+      "equity": 90905434607,
+      "equity_owner": 90905434607,
+      "nci": 0,
       "total": 13786020000,
       "liabilities": 18509089095,
+      "assets": 109414523702,
       "current_liabilities": 4723069095,
       "noncurrent_liabilities": 13786020000,
       "accounts": [
@@ -2582,18 +2835,20 @@
       "revenue": 2254978556,
       "end": "2026-02-28",
       "start": "2025-09-01",
-      "days": 181,
-      "assets": 109414523702,
-      "equity": 90905434607,
-      "equity_owner": 90905434607,
-      "nci": 0
+      "days": 181
     },
     "basis": "CFS",
     "rcept_no": "20261118000327",
     "dividends": [
       {
-        "end": "2025-02-28",
+        "end": "2024-08-31",
         "days": null,
+        "dps": 126,
+        "report": "20251120000571"
+      },
+      {
+        "end": "2025-02-28",
+        "days": 181,
         "dps": 127,
         "report": "20260513000783"
       },
@@ -2620,15 +2875,20 @@
     "trailing_dps": 164,
     "notes": [],
     "name": "신한글로벌액티브리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01714997"
   },
   "396690": {
     "current": {
       "short": 212351974894,
       "long": 0,
+      "investment_property": 322527254263,
+      "equity": 144295923542,
+      "equity_owner": 143989946331,
+      "nci": 305977211,
       "total": 212351974894,
       "liabilities": 239110464867,
+      "assets": 383406388409,
       "current_liabilities": 237493031306,
       "noncurrent_liabilities": 1617433561,
       "accounts": [
@@ -2658,18 +2918,18 @@
       "revenue": 11842441279,
       "end": "2026-03-31",
       "start": "2025-10-01",
-      "days": 182,
-      "assets": 383406388409,
-      "investment_property": 322527254263,
-      "equity": 144295923542,
-      "equity_owner": 143989946331,
-      "nci": 305977211
+      "days": 182
     },
     "previous": {
       "short": 117151273420,
       "long": 79504740000,
+      "investment_property": 302079295856,
+      "equity": 149265041654,
+      "equity_owner": 148956148423,
+      "nci": 308893231,
       "total": 196656013420,
       "liabilities": 216684270626,
+      "assets": 365949312280,
       "current_liabilities": 125387144098,
       "noncurrent_liabilities": 91297126528,
       "accounts": [
@@ -2699,19 +2959,26 @@
       "revenue": 12192220640,
       "end": "2025-09-30",
       "start": "2025-04-01",
-      "days": 183,
-      "assets": 365949312280,
-      "investment_property": 302079295856,
-      "equity": 149265041654,
-      "equity_owner": 148956148423,
-      "nci": 308893231
+      "days": 183
     },
     "basis": "CFS",
     "rcept_no": "20260616000171",
     "dividends": [
       {
-        "end": "2025-03-31",
+        "end": "2024-03-31",
         "days": null,
+        "dps": 120,
+        "report": "20250620000484"
+      },
+      {
+        "end": "2024-09-30",
+        "days": 183,
+        "dps": 132,
+        "report": "20251215000282"
+      },
+      {
+        "end": "2025-03-31",
+        "days": 182,
         "dps": 142,
         "report": "20260616000171"
       },
@@ -2732,15 +2999,20 @@
     "trailing_dps": 265,
     "notes": [],
     "name": "미래에셋글로벌리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01576102"
   },
   "357430": {
     "current": {
       "short": 4500000000,
       "long": 40391854425,
+      "investment_property": 65203127136,
+      "equity": 94201341374,
+      "equity_owner": 94201341374,
+      "nci": 0,
       "total": 44891854425,
       "liabilities": 56024318397,
+      "assets": 150225659771,
       "current_liabilities": 6103424457,
       "noncurrent_liabilities": 49920893940,
       "accounts": [
@@ -2770,18 +3042,18 @@
       "revenue": 3522928893,
       "end": "2026-03-31",
       "start": "2025-10-01",
-      "days": 182,
-      "assets": 150225659771,
-      "investment_property": 65203127136,
-      "equity": 94201341374,
-      "equity_owner": 94201341374,
-      "nci": 0
+      "days": 182
     },
     "previous": {
       "short": 4500000000,
       "long": 40158690000,
+      "investment_property": 64467273416,
+      "equity": 101444915078,
+      "equity_owner": 101444915078,
+      "nci": 0,
       "total": 44658690000,
       "liabilities": 53430361897,
+      "assets": 154875276975,
       "current_liabilities": 5959349624,
       "noncurrent_liabilities": 47471012273,
       "accounts": [
@@ -2811,19 +3083,26 @@
       "revenue": 4128904816,
       "end": "2025-09-30",
       "start": "2025-04-01",
-      "days": 183,
-      "assets": 154875276975,
-      "investment_property": 64467273416,
-      "equity": 101444915078,
-      "equity_owner": 101444915078,
-      "nci": 0
+      "days": 183
     },
     "basis": "CFS",
     "rcept_no": "20260618000369",
     "dividends": [
       {
-        "end": "2025-03-31",
+        "end": "2024-03-31",
         "days": null,
+        "dps": 86,
+        "report": "20250610000442"
+      },
+      {
+        "end": "2024-09-30",
+        "days": 183,
+        "dps": 44,
+        "report": "20251218000386"
+      },
+      {
+        "end": "2025-03-31",
+        "days": 182,
         "dps": 61,
         "report": "20260618000369"
       },
@@ -2844,7 +3123,7 @@
     "trailing_dps": 142,
     "notes": [],
     "name": "마스턴프리미어리츠",
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-30",
     "corp_code": "01442966"
   }
 }

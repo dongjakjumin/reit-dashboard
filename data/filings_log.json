@@ -44,7 +44,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -66,7 +66,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -88,7 +88,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -110,7 +110,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -132,7 +132,7 @@
   "founding_capital": 6081500000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -162,7 +162,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -203,7 +203,9 @@
     "보완완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-11-30",
+  "result_kind": "인가",
+  "result_date": "2026-11-30"
  },
  "11856": {
   "id": 11856,
@@ -218,7 +220,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -244,7 +246,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -294,7 +296,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -316,7 +318,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -338,7 +340,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -360,7 +362,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -382,7 +384,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -404,7 +406,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -430,7 +432,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -452,7 +454,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -474,7 +476,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -496,7 +498,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -518,7 +520,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -540,7 +542,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-21",
@@ -562,7 +564,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-23",
@@ -584,11 +586,55 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-11-30",
   "status_history": [
    [
     "2026-11-24",
     "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11920": {
+  "id": 11920,
+  "reit_id": 1272,
+  "date": "2026-11-30",
+  "req_type": "프로젝트리츠 설립신고",
+  "name": "주식회사에스비에스에이아이케이콘텐츠허브프로젝트위탁관리부동산투자회사",
+  "applicant": "마스턴투자운용(주)",
+  "status": "접수",
+  "project_name": "등촌동 SBS데이터센터 개발사업",
+  "biz_type": "개발",
+  "founding_capital": 5000000000,
+  "public_duty": "N",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status_history": [
+   [
+    "2026-11-30",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11918": {
+  "id": 11918,
+  "reit_id": 1183,
+  "date": "2026-11-30",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사코람코가치투자숭례위탁관리부동산투자회사",
+  "applicant": "(주)코람코자산신탁",
+  "status": "보완완료",
+  "project_name": "에티버스타워",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30",
+  "status_history": [
+   [
+    "2026-11-30",
+    "보완완료"
    ]
   ],
   "gone_on": null
