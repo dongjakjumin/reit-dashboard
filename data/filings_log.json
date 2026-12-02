@@ -44,7 +44,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -66,7 +66,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -88,7 +88,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -110,7 +110,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -147,7 +147,9 @@
     "보완완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-02",
+  "result_kind": "신고",
+  "result_date": "2026-11-30"
  },
  "11877": {
   "id": 11877,
@@ -162,7 +164,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -220,7 +222,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -246,7 +248,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -303,7 +305,9 @@
     "보완완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-02",
+  "result_kind": "인가",
+  "result_date": "2026-12-01"
  },
  "11827": {
   "id": 11827,
@@ -318,7 +322,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -334,17 +338,21 @@
   "req_type": "변경인가/등록/신고",
   "name": "주식회사마스턴제146호위탁관리부동산투자회사",
   "applicant": "마스턴투자운용(주)",
-  "status": "보완완료",
+  "status": "검토완료",
   "project_name": "마포 염리동 공공지원민간임대주택(청년안심주택) 개발사업",
   "biz_type": "개발",
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
     "보완완료"
+   ],
+   [
+    "2026-12-02",
+    "검토완료"
    ]
   ],
   "gone_on": null
@@ -362,7 +370,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -384,7 +392,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -406,7 +414,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -432,7 +440,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -454,7 +462,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -476,7 +484,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -498,7 +506,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -520,7 +528,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -542,7 +550,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-21",
@@ -558,17 +566,21 @@
   "req_type": "프로젝트리츠 설립신고",
   "name": "주식회사 코람코프라임에셋제1호프로젝트위탁관리자부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "접수",
+  "status": "보완요청",
   "project_name": "구의동 우정재산 개발사업",
   "biz_type": "개발",
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-23",
     "접수"
+   ],
+   [
+    "2026-12-02",
+    "보완요청"
    ]
   ],
   "gone_on": null
@@ -586,7 +598,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-24",
@@ -608,7 +620,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-30",
@@ -630,10 +642,76 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-02",
   "status_history": [
    [
     "2026-11-30",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11927": {
+  "id": 11927,
+  "reit_id": 1273,
+  "date": "2026-12-01",
+  "req_type": "영업인가",
+  "name": "(주)코람코서울역오피스위탁관리자부동산투자회사",
+  "applicant": "(주)코람코자산신탁",
+  "status": "보완완료",
+  "project_name": "서울역 오피스 개발사업(남대문로 5가 17-1번지 외 15필지)",
+  "biz_type": "개발",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "status_history": [
+   [
+    "2026-12-02",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11925": {
+  "id": 11925,
+  "reit_id": 472,
+  "date": "2026-12-01",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)뉴코아강남기업구조조정부동산투자회사",
+  "applicant": "코레이트자산운용 주식회사",
+  "status": "접수",
+  "project_name": "뉴코아강남기업구조조정부동산투자회사",
+  "biz_type": "매입(일반)",
+  "founding_capital": 1000000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "status_history": [
+   [
+    "2026-12-02",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11924": {
+  "id": 11924,
+  "reit_id": 975,
+  "date": "2026-12-01",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)구리갈매대토개발위탁관리부동산투자회사(인가등록)",
+  "applicant": "한국토지주택공사",
+  "status": "보완완료",
+  "project_name": "구리갈매대토개발",
+  "biz_type": "개발",
+  "founding_capital": 71041089600,
+  "public_duty": "N",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "status_history": [
+   [
+    "2026-12-02",
     "보완완료"
    ]
   ],
