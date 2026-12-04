@@ -44,7 +44,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -70,7 +70,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -92,7 +92,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -118,7 +118,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -172,7 +172,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -230,7 +230,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -256,7 +256,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -354,7 +354,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -380,7 +380,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -402,7 +402,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -424,7 +424,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -450,7 +450,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -472,7 +472,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -494,7 +494,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -516,7 +516,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -538,7 +538,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -560,7 +560,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-21",
@@ -576,13 +576,13 @@
   "req_type": "프로젝트리츠 설립신고",
   "name": "주식회사 코람코프라임에셋제1호프로젝트위탁관리자부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "구의동 우정재산 개발사업",
   "biz_type": "개발",
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-23",
@@ -591,6 +591,10 @@
    [
     "2026-12-02",
     "보완요청"
+   ],
+   [
+    "2026-12-04",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -608,7 +612,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-24",
@@ -630,7 +634,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-30",
@@ -652,7 +656,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-11-30",
@@ -668,17 +672,21 @@
   "req_type": "영업인가",
   "name": "(주)코람코서울역오피스위탁관리자부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "보완완료",
+  "status": "보완요청",
   "project_name": "서울역 오피스 개발사업(남대문로 5가 17-1번지 외 15필지)",
   "biz_type": "개발",
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-12-02",
     "보완완료"
+   ],
+   [
+    "2026-12-04",
+    "보완요청"
    ]
   ],
   "gone_on": null
@@ -696,7 +704,7 @@
   "founding_capital": 1000000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-12-02",
@@ -718,7 +726,7 @@
   "founding_capital": 71041089600,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "status_history": [
    [
     "2026-12-02",
