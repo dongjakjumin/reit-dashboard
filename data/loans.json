@@ -3607,92 +3607,21 @@
   },
   "377190": {
     "name": "디앤디플랫폼리츠",
-    "rcept_no": "20260602000529",
+    "rcept_no": "20261202000415",
     "basis": "CFS",
-    "doc": "20260602000529_00761.xml",
+    "doc": "20261202000415_00761.xml",
     "unit": "천원",
-    "end": "2026-03-31",
+    "end": "2026-09-30",
     "tables": [
-      93,
-      95
+      91
     ],
     "loans": [
       {
         "kind": "장기차입금(주1)",
-        "lender": "KEB하나은행",
-        "maturity": "2027-05-20",
-        "rate_text": "4.30%",
-        "rate": 4.3,
-        "rate_type": "고정",
-        "amount": 100000000000,
-        "fx": false
-      },
-      {
-        "kind": "장기차입금(주1)",
-        "lender": "농협생명보험",
-        "maturity": "2027-05-20",
-        "rate_text": "4.30%",
-        "rate": 4.3,
-        "rate_type": "고정",
-        "amount": 70000000000,
-        "fx": false
-      },
-      {
-        "kind": "장기차입금(주1)",
-        "lender": "새마을금고중앙회",
-        "maturity": "2027-05-20",
-        "rate_text": "4.30%",
-        "rate": 4.3,
-        "rate_type": "고정",
-        "amount": 50000000000,
-        "fx": false
-      },
-      {
-        "kind": "장기차입금(주1)",
-        "lender": "신용협동조합중앙회",
-        "maturity": "2027-05-20",
-        "rate_text": "4.30%",
-        "rate": 4.3,
-        "rate_type": "고정",
-        "amount": 39700000000,
-        "fx": false
-      },
-      {
-        "kind": "장기차입금(주1)",
-        "lender": "한국스탠다드차타드은행",
-        "maturity": "2027-05-20",
-        "rate_text": "4.30%",
-        "rate": 4.3,
-        "rate_type": "고정",
-        "amount": 35000000000,
-        "fx": false
-      },
-      {
-        "kind": "장기차입금(주1)",
-        "lender": "롯데캐피탈",
-        "maturity": "2027-05-20",
-        "rate_text": "4.30%",
-        "rate": 4.3,
-        "rate_type": "고정",
-        "amount": 30000000000,
-        "fx": false
-      },
-      {
-        "kind": "장기차입금(주1)",
-        "lender": "중소기업은행",
-        "maturity": "2027-05-20",
-        "rate_text": "4.30%",
-        "rate": 4.3,
-        "rate_type": "고정",
-        "amount": 30000000000,
-        "fx": false
-      },
-      {
-        "kind": "장기차입금(주1)",
         "lender": "신한은행",
-        "maturity": "2026-09-04",
-        "rate_text": "4.87%",
-        "rate": 4.87,
+        "maturity": "2027-03-04",
+        "rate_text": "5.60%",
+        "rate": 5.6,
         "rate_type": "고정",
         "amount": 30000000000,
         "fx": false
@@ -3700,21 +3629,51 @@
       {
         "kind": "장기차입금(주1)",
         "lender": "우리은행",
-        "maturity": "2026-09-04",
-        "rate_text": "4.87%",
-        "rate": 4.87,
+        "maturity": "2027-03-04",
+        "rate_text": "5.60%",
+        "rate": 5.6,
         "rate_type": "고정",
         "amount": 31700000000,
         "fx": false
       },
       {
         "kind": "장기차입금(주1)",
-        "lender": "삼성생명",
-        "maturity": "2026-04-24",
+        "lender": "농협생명보험(주)",
+        "maturity": "2028-04-24",
+        "rate_text": "5.00%",
+        "rate": 5.0,
+        "rate_type": "고정",
+        "amount": 40000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "(주)오케이저축은행",
+        "maturity": "2028-04-24",
+        "rate_text": "5.00%",
+        "rate": 5.0,
+        "rate_type": "고정",
+        "amount": 10000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "챔피언파스토제일차(주)",
+        "maturity": "2028-04-24",
         "rate_text": "5.50%",
         "rate": 5.5,
         "rate_type": "고정",
-        "amount": 61800000000,
+        "amount": 3000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "챔피언파스토제이차(주)",
+        "maturity": "2028-04-24",
+        "rate_text": "5.50%",
+        "rate": 5.5,
+        "rate_type": "고정",
+        "amount": 8800000000,
         "fx": false
       },
       {
@@ -3728,35 +3687,117 @@
         "fx": false
       },
       {
-        "kind": "단기사채",
-        "lender": "",
-        "maturity": "2026-05-27",
-        "rate_text": "4.30%",
-        "rate": 4.3,
+        "kind": "장기차입금(주1)",
+        "lender": "신용협동조합중앙회",
+        "maturity": "2027-04-30",
+        "rate_text": "4.00%",
+        "rate": 4.0,
         "rate_type": "고정",
-        "amount": 78000000000,
+        "amount": 50000000000,
         "fx": false
       },
       {
-        "kind": "단기사채",
-        "lender": "",
-        "maturity": "2026-06-30",
-        "rate_text": "4.80%",
-        "rate": 4.8,
+        "kind": "장기차입금(주1)",
+        "lender": "국민은행",
+        "maturity": "2027-04-30",
+        "rate_text": "4.00%",
+        "rate": 4.0,
         "rate_type": "고정",
-        "amount": 22000000000,
+        "amount": 25000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "미즈호은행",
+        "maturity": "2027-04-30",
+        "rate_text": "4.00%",
+        "rate": 4.0,
+        "rate_type": "고정",
+        "amount": 79000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "우리은행(캡스톤플랫폼2호)",
+        "maturity": "2027-04-30",
+        "rate_text": "4.00%",
+        "rate": 4.0,
+        "rate_type": "고정",
+        "amount": 50000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "케이비손해보험",
+        "maturity": "2027-04-30",
+        "rate_text": "4.00%",
+        "rate": 4.0,
+        "rate_type": "고정",
+        "amount": 80000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "하나은행",
+        "maturity": "2027-04-30",
+        "rate_text": "4.00%",
+        "rate": 4.0,
+        "rate_type": "고정",
+        "amount": 25000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "한국스탠다드차타드은행",
+        "maturity": "2027-04-30",
+        "rate_text": "4.00%",
+        "rate": 4.0,
+        "rate_type": "고정",
+        "amount": 30000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "과학기술인공제회",
+        "maturity": "2027-04-30",
+        "rate_text": "6.00%",
+        "rate": 6.0,
+        "rate_type": "고정",
+        "amount": 28000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "중소기업은행(KB부동산사모2호)",
+        "maturity": "2027-04-30",
+        "rate_text": "6.00%",
+        "rate": 6.0,
+        "rate_type": "고정",
+        "amount": 15000000000,
+        "fx": false
+      },
+      {
+        "kind": "장기차입금(주1)",
+        "lender": "케이비캐피탈",
+        "maturity": "2027-04-30",
+        "rate_text": "6.00%",
+        "rate": 6.0,
+        "rate_type": "고정",
+        "amount": 9000000000,
         "fx": false
       }
     ],
-    "nominal": 674300000000,
-    "adjustments": -1385969000,
-    "reclassifications": -219538361000,
-    "bs_total": 672914031030,
-    "diff": -30,
+    "nominal": 610600000000,
+    "adjustments": -1200889000,
+    "reclassifications": -548778791000,
+    "bs_total": 609399111002,
+    "diff": -2,
     "match": "일치",
     "fixed_share": 1.0,
-    "avg_rate": 4.492702061397004,
-    "skipped": [],
+    "avg_rate": 4.505830330822143,
+    "skipped": [
+      "표 93: 당기 잔액 없음"
+    ],
     "warn": []
   },
   "400760": {
