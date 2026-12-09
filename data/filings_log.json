@@ -248,7 +248,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -402,7 +402,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -424,7 +424,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -446,7 +446,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -472,7 +472,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -494,7 +494,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -516,7 +516,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -538,7 +538,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -560,7 +560,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -582,7 +582,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-21",
@@ -604,7 +604,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-23",
@@ -634,7 +634,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-24",
@@ -660,7 +660,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-30",
@@ -686,7 +686,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-11-30",
@@ -708,7 +708,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-12-02",
@@ -734,7 +734,7 @@
   "founding_capital": 1000000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-12-02",
@@ -756,7 +756,7 @@
   "founding_capital": 71041089600,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-12-02",
@@ -778,7 +778,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-12-07",
@@ -794,16 +794,42 @@
   "req_type": "영업등록",
   "name": "주식회사 하나하우징서초위탁관리부동산투자회사",
   "applicant": "하나대체투자자산운용",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "서초동 임대주택 매입 및 임대운영 사업",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "status_history": [
    [
     "2026-12-07",
+    "보완요청"
+   ],
+   [
+    "2026-12-09",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11942": {
+  "id": 11942,
+  "reit_id": 1277,
+  "date": "2026-12-09",
+  "req_type": "영업등록",
+  "name": "주식회사 코람코서울역오피스위탁관리모부동산투자회사",
+  "applicant": "(주)코람코자산신탁",
+  "status": "보완요청",
+  "project_name": "모리츠(자리츠 주식 인수)",
+  "biz_type": "개발",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "status_history": [
+   [
+    "2026-12-09",
     "보완요청"
    ]
   ],
