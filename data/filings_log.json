@@ -248,7 +248,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -402,7 +402,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -424,7 +424,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -446,7 +446,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -472,7 +472,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -494,7 +494,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -516,7 +516,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -538,7 +538,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -560,7 +560,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -582,7 +582,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-21",
@@ -604,7 +604,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-23",
@@ -634,7 +634,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-24",
@@ -660,7 +660,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-30",
@@ -686,7 +686,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-11-30",
@@ -702,13 +702,13 @@
   "req_type": "영업인가",
   "name": "(주)코람코서울역오피스위탁관리자부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "서울역 오피스 개발사업(남대문로 5가 17-1번지 외 15필지)",
   "biz_type": "개발",
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-12-02",
@@ -717,6 +717,10 @@
    [
     "2026-12-04",
     "보완요청"
+   ],
+   [
+    "2026-12-15",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -734,7 +738,7 @@
   "founding_capital": 1000000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-12-02",
@@ -756,7 +760,7 @@
   "founding_capital": 71041089600,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-12-02",
@@ -772,17 +776,21 @@
   "req_type": "변경인가/등록/신고",
   "name": "주식회사 인천검단부천괴안주택위탁관리부동산투자회사",
   "applicant": "한국토지주택공사",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "인천검단부천괴안주택개발리츠",
   "biz_type": "개발",
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-12-07",
     "보완요청"
+   ],
+   [
+    "2026-12-15",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -794,13 +802,13 @@
   "req_type": "영업등록",
   "name": "주식회사 하나하우징서초위탁관리부동산투자회사",
   "applicant": "하나대체투자자산운용",
-  "status": "보완완료",
+  "status": "보완요청",
   "project_name": "서초동 임대주택 매입 및 임대운영 사업",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-12-07",
@@ -809,6 +817,10 @@
    [
     "2026-12-09",
     "보완완료"
+   ],
+   [
+    "2026-12-15",
+    "보완요청"
    ]
   ],
   "gone_on": null
@@ -820,17 +832,131 @@
   "req_type": "영업등록",
   "name": "주식회사 코람코서울역오피스위탁관리모부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "모리츠(자리츠 주식 인수)",
   "biz_type": "개발",
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09",
+  "last_seen": "2026-12-15",
   "status_history": [
    [
     "2026-12-09",
     "보완요청"
+   ],
+   [
+    "2026-12-15",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11946": {
+  "id": 11946,
+  "reit_id": 1190,
+  "date": "2026-12-14",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사 에이치엘제4호위탁관리부동산투자회사",
+  "applicant": "에이치엘리츠운용 주식회사",
+  "status": "접수",
+  "project_name": "서울 방이 공공지원 민간임대주택 개발사업",
+  "biz_type": "개발",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status_history": [
+   [
+    "2026-12-15",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11945": {
+  "id": 11945,
+  "reit_id": 1280,
+  "date": "2026-12-11",
+  "req_type": "영업인가",
+  "name": "㈜코크렙제83호위탁관리부동산투자회사",
+  "applicant": "(주)코람코자산신탁",
+  "status": "보완완료",
+  "project_name": "여의도 ABL타워 실물 매입",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status_history": [
+   [
+    "2026-12-15",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11943": {
+  "id": 11943,
+  "reit_id": 1278,
+  "date": "2026-12-10",
+  "req_type": "프로젝트리츠 설립신고",
+  "name": "주식회사 에이치엘제11호김포구래프로젝트위탁관리부동산투자회사",
+  "applicant": "에이치엘리츠운용 주식회사",
+  "status": "보완완료",
+  "project_name": "김포시 구래동 데이터센터 개발사업",
+  "biz_type": "개발",
+  "founding_capital": 5000000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status_history": [
+   [
+    "2026-12-15",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11939": {
+  "id": 11939,
+  "reit_id": 935,
+  "date": "2026-12-10",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주) 신한글로벌제1호위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "보완완료",
+  "project_name": "USA GB Fund, PRISA LP, CBRE USCP 해외 Open End Fund 투자",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status_history": [
+   [
+    "2026-12-15",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11938": {
+  "id": 11938,
+  "reit_id": 936,
+  "date": "2026-12-10",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사 신한글로벌액티브위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "보완완료",
+  "project_name": "USAA GB, PRISA LP, CBRE USCP 해외 Open End Fund 투자",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15",
+  "status_history": [
+   [
+    "2026-12-15",
+    "보완완료"
    ]
   ],
   "gone_on": null

@@ -1,6 +1,57 @@
 {
   "395400": {
     "current": {
+      "short": 1572315169302,
+      "long": 1625609073857,
+      "investment_property": 5239959839380,
+      "equity": 2044471315383,
+      "equity_owner": 1963278548260,
+      "nci": 81192767123,
+      "total": 3197924243159,
+      "liabilities": 3474161486973,
+      "assets": 5518632802356,
+      "current_liabilities": 1630664300550,
+      "noncurrent_liabilities": 1843497186423,
+      "accounts": [
+        {
+          "name": "유동성사채",
+          "amount": 734530424874,
+          "current": true
+        },
+        {
+          "name": "유동성장기부채",
+          "amount": 837784744428,
+          "current": true
+        },
+        {
+          "name": "사채",
+          "amount": 349149908967,
+          "current": false
+        },
+        {
+          "name": "장기차입금",
+          "amount": 1276459164890,
+          "current": false
+        }
+      ],
+      "cost": 35286946856,
+      "cost_name": "금융비용",
+      "interest": 30266746810,
+      "interest_source": "이자 지급액",
+      "interest_accounts": [
+        {
+          "name": "이자의 지급",
+          "account_id": "ifrs-full_InterestPaidClassifiedAsOperatingActivities",
+          "amount": 30266746810
+        }
+      ],
+      "op": 58088554679,
+      "revenue": 65399459375,
+      "end": "2026-09-30",
+      "start": "2026-07-01",
+      "days": 92
+    },
+    "previous": {
       "short": 1364248103044,
       "long": 1738834065609,
       "investment_property": 5239881105440,
@@ -13,11 +64,6 @@
       "current_liabilities": 1421747538671,
       "noncurrent_liabilities": 1958684591949,
       "accounts": [
-        {
-          "name": "유동성전환사채",
-          "amount": 0,
-          "current": true
-        },
         {
           "name": "유동성사채",
           "amount": 694543290768,
@@ -56,64 +102,8 @@
       "start": "2026-04-01",
       "days": 91
     },
-    "previous": {
-      "short": 1243689893284,
-      "long": 1860164927683,
-      "investment_property": 5232672201430,
-      "equity": 2025843564077,
-      "equity_owner": 1944679728461,
-      "nci": 81163835616,
-      "total": 3103854820967,
-      "liabilities": 3382988684641,
-      "assets": 5408832248718,
-      "current_liabilities": 1318000437012,
-      "noncurrent_liabilities": 2064988247629,
-      "accounts": [
-        {
-          "name": "유동성전환사채",
-          "amount": 0,
-          "current": true
-        },
-        {
-          "name": "유동성사채",
-          "amount": 574613443933,
-          "current": true
-        },
-        {
-          "name": "유동성장기부채",
-          "amount": 669076449351,
-          "current": true
-        },
-        {
-          "name": "사채",
-          "amount": 408926844085,
-          "current": false
-        },
-        {
-          "name": "장기차입금",
-          "amount": 1451238083598,
-          "current": false
-        }
-      ],
-      "cost": 33926344403,
-      "cost_name": "금융비용",
-      "interest": 29305403930,
-      "interest_source": "이자 지급액",
-      "interest_accounts": [
-        {
-          "name": "이자의 지급",
-          "account_id": "ifrs-full_InterestPaidClassifiedAsOperatingActivities",
-          "amount": 29305403930
-        }
-      ],
-      "op": 53853739755,
-      "revenue": 63369239197,
-      "end": "2026-03-31",
-      "start": "2026-01-01",
-      "days": 90
-    },
     "basis": "CFS",
-    "rcept_no": "20260908000397",
+    "rcept_no": "20261209000476",
     "dividends": [
       {
         "end": "2024-03-31",
@@ -167,20 +157,26 @@
         "end": "2026-03-31",
         "days": 90,
         "dps": 68,
-        "report": "20260908000397"
+        "report": "20261209000476"
       },
       {
         "end": "2026-06-30",
         "days": 91,
         "dps": 68,
-        "report": "20260908000397"
+        "report": "20261209000476"
+      },
+      {
+        "end": "2026-09-30",
+        "days": 92,
+        "dps": 72,
+        "report": "20261209000476"
       }
     ],
-    "dividend_end": "2026-06-30",
-    "trailing_dps": 268,
+    "dividend_end": "2026-09-30",
+    "trailing_dps": 274,
     "notes": [],
     "name": "SK리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01535150"
   },
   "330590": {
@@ -300,7 +296,7 @@
     "trailing_dps": 262,
     "notes": [],
     "name": "롯데리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01363818"
   },
   "451800": {
@@ -430,7 +426,7 @@
     "trailing_dps": 270,
     "notes": [],
     "name": "한화리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01669226"
   },
   "365550": {
@@ -562,7 +558,7 @@
     "trailing_dps": 278,
     "notes": [],
     "name": "ESR켄달스퀘어리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01437186"
   },
   "293940": {
@@ -712,7 +708,7 @@
     "trailing_dps": 366,
     "notes": [],
     "name": "신한알파리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01276594"
   },
   "448730": {
@@ -868,7 +864,7 @@
     "trailing_dps": 276,
     "notes": [],
     "name": "삼성FN리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01688896"
   },
   "357120": {
@@ -1042,7 +1038,7 @@
     "trailing_dps": 327,
     "notes": [],
     "name": "코람코라이프인프라리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01430475"
   },
   "348950": {
@@ -1216,7 +1212,7 @@
     "trailing_dps": null,
     "notes": [],
     "name": "제이알글로벌리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01415892"
   },
   "0030R0": {
@@ -1346,7 +1342,7 @@
     "trailing_dps": 292,
     "notes": [],
     "name": "대신밸류리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01885222"
   },
   "404990": {
@@ -1490,7 +1486,7 @@
     "trailing_dps": 268,
     "notes": [],
     "name": "신한서부티엔디리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01436558"
   },
   "334890": {
@@ -1611,7 +1607,7 @@
       "20241121000504 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리"
     ],
     "name": "이지스밸류플러스리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01394377"
   },
   "088260": {
@@ -1747,7 +1743,7 @@
       "2025-06-30 배당 20260608000343 174 → 20260908000319 173원"
     ],
     "name": "이리츠코크렙",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "00544452"
   },
   "432320": {
@@ -1909,7 +1905,7 @@
       "2024-07-31 배당 20250417000094 188 → 20251024000148 170원"
     ],
     "name": "KB스타리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01622720"
   },
   "377190": {
@@ -2049,7 +2045,7 @@
     "trailing_dps": 330,
     "notes": [],
     "name": "디앤디플랫폼리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01475609"
   },
   "400760": {
@@ -2193,7 +2189,7 @@
     "trailing_dps": 300,
     "notes": [],
     "name": "NH올원리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01480780"
   },
   "350520": {
@@ -2315,7 +2311,7 @@
     "trailing_dps": 300,
     "notes": [],
     "name": "이지스레지던스리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01436628"
   },
   "417310": {
@@ -2527,7 +2523,7 @@
       "20260812000759 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리"
     ],
     "name": "NH프라임리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01391033"
   },
   "145270": {
@@ -2643,7 +2639,7 @@
     "trailing_dps": 50,
     "notes": [],
     "name": "케이탑리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "00861076"
   },
   "357250": {
@@ -2759,7 +2755,7 @@
       "20260819000222 보통주 표시가 없어 숫자가 있는 유일한 주당 현금배당금 줄을 보통주로 처리"
     ],
     "name": "미래에셋맵스리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01437292"
   },
   "481850": {
@@ -2881,7 +2877,7 @@
     "trailing_dps": 164,
     "notes": [],
     "name": "신한글로벌액티브리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01714997"
   },
   "396690": {
@@ -3005,7 +3001,7 @@
     "trailing_dps": 265,
     "notes": [],
     "name": "미래에셋글로벌리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01576102"
   },
   "357430": {
@@ -3129,7 +3125,7 @@
     "trailing_dps": 142,
     "notes": [],
     "name": "마스턴프리미어리츠",
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-15",
     "corp_code": "01442966"
   }
 }
