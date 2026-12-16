@@ -248,7 +248,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -402,7 +402,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -424,7 +424,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -440,13 +440,13 @@
   "req_type": "영업인가",
   "name": "주식회사 알파씨엘씨제1호위탁관리부동산투자회사",
   "applicant": "알파씨엘씨리츠운용 주식회사",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "주식회사 알파씨엘씨제1호위탁관리부동산투자회사",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -455,6 +455,10 @@
    [
     "2026-11-26",
     "보완요청"
+   ],
+   [
+    "2026-12-16",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -472,7 +476,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -494,7 +498,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -516,7 +520,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -538,7 +542,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -560,7 +564,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -582,7 +586,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-21",
@@ -604,7 +608,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-23",
@@ -634,7 +638,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-24",
@@ -660,7 +664,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-30",
@@ -686,7 +690,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-11-30",
@@ -708,7 +712,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-02",
@@ -738,7 +742,7 @@
   "founding_capital": 1000000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-02",
@@ -754,17 +758,21 @@
   "req_type": "변경인가/등록/신고",
   "name": "(주)구리갈매대토개발위탁관리부동산투자회사(인가등록)",
   "applicant": "한국토지주택공사",
-  "status": "보완완료",
+  "status": "보완요청",
   "project_name": "구리갈매대토개발",
   "biz_type": "개발",
   "founding_capital": 71041089600,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-02",
     "보완완료"
+   ],
+   [
+    "2026-12-16",
+    "보완요청"
    ]
   ],
   "gone_on": null
@@ -782,7 +790,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-07",
@@ -802,13 +810,13 @@
   "req_type": "영업등록",
   "name": "주식회사 하나하우징서초위탁관리부동산투자회사",
   "applicant": "하나대체투자자산운용",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "서초동 임대주택 매입 및 임대운영 사업",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-07",
@@ -821,6 +829,10 @@
    [
     "2026-12-15",
     "보완요청"
+   ],
+   [
+    "2026-12-16",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -838,7 +850,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-09",
@@ -864,7 +876,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-15",
@@ -880,17 +892,21 @@
   "req_type": "영업인가",
   "name": "㈜코크렙제83호위탁관리부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "보완완료",
+  "status": "보완요청",
   "project_name": "여의도 ABL타워 실물 매입",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-15",
     "보완완료"
+   ],
+   [
+    "2026-12-16",
+    "보완요청"
    ]
   ],
   "gone_on": null
@@ -902,17 +918,21 @@
   "req_type": "프로젝트리츠 설립신고",
   "name": "주식회사 에이치엘제11호김포구래프로젝트위탁관리부동산투자회사",
   "applicant": "에이치엘리츠운용 주식회사",
-  "status": "보완완료",
+  "status": "보완요청",
   "project_name": "김포시 구래동 데이터센터 개발사업",
   "biz_type": "개발",
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-15",
     "보완완료"
+   ],
+   [
+    "2026-12-16",
+    "보완요청"
    ]
   ],
   "gone_on": null
@@ -930,7 +950,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-15",
@@ -952,7 +972,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15",
+  "last_seen": "2026-12-16",
   "status_history": [
    [
     "2026-12-15",
