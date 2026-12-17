@@ -248,7 +248,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -402,7 +402,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -424,7 +424,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -446,7 +446,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -476,7 +476,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -498,7 +498,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -520,7 +520,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -542,7 +542,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -564,7 +564,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -586,7 +586,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-21",
@@ -623,7 +623,9 @@
     "보완완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-17",
+  "result_kind": "신고",
+  "result_date": "2026-12-17"
  },
  "11914": {
   "id": 11914,
@@ -638,7 +640,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-24",
@@ -664,7 +666,7 @@
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-30",
@@ -690,7 +692,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-11-30",
@@ -712,7 +714,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-02",
@@ -742,7 +744,7 @@
   "founding_capital": 1000000000,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-02",
@@ -758,13 +760,13 @@
   "req_type": "변경인가/등록/신고",
   "name": "(주)구리갈매대토개발위탁관리부동산투자회사(인가등록)",
   "applicant": "한국토지주택공사",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "구리갈매대토개발",
   "biz_type": "개발",
   "founding_capital": 71041089600,
   "public_duty": "N",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-02",
@@ -773,6 +775,10 @@
    [
     "2026-12-16",
     "보완요청"
+   ],
+   [
+    "2026-12-17",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -790,7 +796,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-07",
@@ -816,7 +822,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-07",
@@ -850,7 +856,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-09",
@@ -876,7 +882,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-15",
@@ -892,13 +898,13 @@
   "req_type": "영업인가",
   "name": "㈜코크렙제83호위탁관리부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "여의도 ABL타워 실물 매입",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-15",
@@ -907,6 +913,10 @@
    [
     "2026-12-16",
     "보완요청"
+   ],
+   [
+    "2026-12-17",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -918,13 +928,13 @@
   "req_type": "프로젝트리츠 설립신고",
   "name": "주식회사 에이치엘제11호김포구래프로젝트위탁관리부동산투자회사",
   "applicant": "에이치엘리츠운용 주식회사",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "김포시 구래동 데이터센터 개발사업",
   "biz_type": "개발",
   "founding_capital": 5000000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-15",
@@ -933,6 +943,10 @@
    [
     "2026-12-16",
     "보완요청"
+   ],
+   [
+    "2026-12-17",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -950,7 +964,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-15",
@@ -972,11 +986,495 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "status_history": [
    [
     "2026-12-15",
     "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11994": {
+  "id": 11994,
+  "reit_id": 1124,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사 신한알파강남위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "그레이츠강남(구 BNK타워)",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11993": {
+  "id": 11993,
+  "reit_id": 1021,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사 신한알파서소문위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "서소문 씨티스퀘어 빌딩",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11992": {
+  "id": 11992,
+  "reit_id": 1026,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "신한중소형오피스밸류애드위탁관리자부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "보완완료",
+  "project_name": "패스트파이브타워",
+  "biz_type": "혼합(매입+개발)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11991": {
+  "id": 11991,
+  "reit_id": 1016,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "신한알파서초위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "GS건설 서초타워",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11990": {
+  "id": 11990,
+  "reit_id": 970,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한신용산위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "용산 아스테리움 빌딩 오피스동",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11989": {
+  "id": 11989,
+  "reit_id": 971,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한중소형오피스밸류애드위탁관리모부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "중소형오피스 지분투자",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11988": {
+  "id": 11988,
+  "reit_id": 877,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한케이제2호위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "그레이츠숭례",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11987": {
+  "id": 11987,
+  "reit_id": 849,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한알파역삼위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "역삼빌딩, 캠브리지빌딩",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11986": {
+  "id": 11986,
+  "reit_id": 807,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한케이제1호위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "신한L타워",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11985": {
+  "id": 11985,
+  "reit_id": 811,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한알파남산위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "트윈시티남산 오피스동",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11983": {
+  "id": 11983,
+  "reit_id": 761,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "신한알파광교위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "그레이츠청계, HSBC빌딩",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11982": {
+  "id": 11982,
+  "reit_id": 694,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사 신한알파위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "그레이츠판교",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11981": {
+  "id": 11981,
+  "reit_id": 1115,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사 신한호텔마포위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "신라스테이 마포",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11980": {
+  "id": 11980,
+  "reit_id": 935,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주) 신한글로벌제1호위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "보완완료",
+  "project_name": "USA GB Fund, PRISA LP, CBRE USCP 해외 Open End Fund 투자",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "보완완료"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11979": {
+  "id": 11979,
+  "reit_id": 1003,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한광화문지타워위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "광화문G타워",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11978": {
+  "id": 11978,
+  "reit_id": 936,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "주식회사 신한글로벌액티브위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "USAA GB, PRISA LP, CBRE USCP 해외 Open End Fund 투자",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11977": {
+  "id": 11977,
+  "reit_id": 886,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한서부티엔디제1호위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "용산 그랜드머큐어호텔",
+  "biz_type": "매입(일반)",
+  "founding_capital": 19812954000,
+  "public_duty": "N",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11976": {
+  "id": 11976,
+  "reit_id": 749,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한호텔천안위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "신라스테이 천안",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11975": {
+  "id": 11975,
+  "reit_id": 800,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한서부티엔디위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "인천스퀘어원",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11974": {
+  "id": 11974,
+  "reit_id": 908,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)로지스밸리신한위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "로지스밸리 하나로센터, 로지스밸리 안성센터",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11973": {
+  "id": 11973,
+  "reit_id": 892,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한로지스제2호위탁관리부동산투자회사",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "광주 진우리 물류센터",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
+   ]
+  ],
+  "gone_on": null
+ },
+ "11971": {
+  "id": 11971,
+  "reit_id": 820,
+  "date": "2026-12-16",
+  "req_type": "변경인가/등록/신고",
+  "name": "(주)신한로지스제1호위탁관리부동산투자회사(인가등록)",
+  "applicant": "신한리츠운용(주)",
+  "status": "접수",
+  "project_name": "이천 단천리 물류센터",
+  "biz_type": "매입(일반)",
+  "founding_capital": 300000000,
+  "public_duty": "Y",
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "status_history": [
+   [
+    "2026-12-17",
+    "접수"
    ]
   ],
   "gone_on": null
