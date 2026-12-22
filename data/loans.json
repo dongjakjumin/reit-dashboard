@@ -4335,24 +4335,24 @@
   },
   "396690": {
     "name": "미래에셋글로벌리츠",
-    "rcept_no": "20260616000171",
+    "rcept_no": "20261215000156",
     "basis": "CFS",
-    "doc": "20260616000171_00761.xml",
+    "doc": "20261215000156_00761.xml",
     "unit": "천원",
-    "end": "2026-03-31",
+    "end": "2026-09-30",
     "tables": [
-      119
+      121
     ],
     "loans": [
       {
         "kind": "장기차입금",
-        "lender": "Kookmin Bank New York Branch(주1)",
-        "maturity": "2026-06-25",
-        "rate_text": "2.13",
-        "rate": 2.13,
-        "rate_type": "고정",
-        "amount": 126580776000,
-        "fx": false
+        "lender": "Massachusetts Mutual Life Insurance Company(주1,2)",
+        "maturity": "2029-08-01",
+        "rate_text": "1개월 SOFR + 2.40%",
+        "rate": null,
+        "rate_type": "변동",
+        "amount": 113562240000,
+        "fx": true
       },
       {
         "kind": "장기차입금",
@@ -4361,19 +4361,21 @@
         "rate_text": "LIBOR+1.60%",
         "rate": null,
         "rate_type": "변동",
-        "amount": 85809780000,
+        "amount": 77021280000,
         "fx": true
       }
     ],
-    "nominal": 212390556000,
-    "adjustments": -38581000,
-    "reclassifications": -212351975000,
-    "bs_total": 212351974894,
-    "diff": 106,
-    "match": "일치",
-    "fixed_share": 0.595981188542112,
-    "avg_rate": 2.13,
-    "skipped": [],
+    "nominal": 190583520000,
+    "adjustments": -2021135000,
+    "reclassifications": -77021280000,
+    "bs_total": 192179930428,
+    "diff": -3617545428,
+    "match": "근사",
+    "fixed_share": 0.0,
+    "avg_rate": null,
+    "skipped": [
+      "표 119: 당기말 잔액 열 없음"
+    ],
     "warn": []
   },
   "357430": {
