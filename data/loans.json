@@ -808,28 +808,28 @@
   },
   "451800": {
     "name": "한화리츠",
-    "rcept_no": "20260713000432",
+    "rcept_no": "20261222000639",
     "basis": "OFS",
-    "doc": "20260713000432_00760.xml",
+    "doc": "20261222000639_00760.xml",
     "unit": "천원",
-    "end": "2026-04-30",
+    "end": "2026-10-31",
     "tables": [
-      54,
-      55
+      66,
+      67
     ],
     "loans": [
       {
-        "kind": "단기사채",
-        "lender": "NH투자증권㈜, 한국투자증권㈜",
-        "maturity": "2026-06-05",
-        "rate_text": "3.460%",
-        "rate": 3.46,
+        "kind": "사채",
+        "lender": "NH투자증권㈜, 한화투자증권㈜, 케이비증권㈜",
+        "maturity": "2027-09-03",
+        "rate_text": "4.386%",
+        "rate": 4.386,
         "rate_type": "고정",
-        "amount": 40000000000,
+        "amount": 80000000000,
         "fx": false
       },
       {
-        "kind": "장기사채",
+        "kind": "사채",
         "lender": "한국투자증권㈜,NH투자증권㈜, 키움증권㈜",
         "maturity": "2027-07-09",
         "rate_text": "2.946%",
@@ -839,13 +839,23 @@
         "fx": false
       },
       {
-        "kind": "장기사채",
+        "kind": "사채",
         "lender": "대신증권㈜, 신한투자증권㈜, 삼성증권㈜, 한화투자증권㈜, 하나증권㈜",
         "maturity": "2028-07-07",
         "rate_text": "3.001%",
         "rate": 3.001,
         "rate_type": "고정",
         "amount": 50000000000,
+        "fx": false
+      },
+      {
+        "kind": "사채",
+        "lender": "삼성증권㈜, 키움증권㈜, 신한투자증권㈜",
+        "maturity": "2028-03-03",
+        "rate_text": "4.640%",
+        "rate": 4.64,
+        "rate_type": "고정",
+        "amount": 120000000000,
         "fx": false
       },
       {
@@ -856,16 +866,6 @@
         "rate": null,
         "rate_type": "변동",
         "amount": 80500000000,
-        "fx": false
-      },
-      {
-        "kind": "선순위 차입금 3년물변동금리",
-        "lender": "리치게이트에이치㈜",
-        "maturity": "2028-08-11",
-        "rate_text": "91일 CD금리(10일 산술평균) + 0.95%",
-        "rate": null,
-        "rate_type": "변동",
-        "amount": 36000000000,
         "fx": false
       },
       {
@@ -886,6 +886,16 @@
         "rate": null,
         "rate_type": "변동",
         "amount": 50000000000,
+        "fx": false
+      },
+      {
+        "kind": "선순위 차입금 3년물변동금리",
+        "lender": "리치게이트에이치㈜",
+        "maturity": "2028-08-11",
+        "rate_text": "91일 CD금리 + 0.95%",
+        "rate": null,
+        "rate_type": "변동",
+        "amount": 36000000000,
         "fx": false
       },
       {
@@ -967,16 +977,46 @@
         "rate_type": "고정",
         "amount": 40000000000,
         "fx": false
+      },
+      {
+        "kind": "선순위 차입금 2년물변동금리",
+        "lender": "㈜SC은행",
+        "maturity": "2028-06-05",
+        "rate_text": "91일 CD금리(10일 산술평균) + 1.20%",
+        "rate": null,
+        "rate_type": "변동",
+        "amount": 80000000000,
+        "fx": false
+      },
+      {
+        "kind": "선순위 차입금 2년물변동금리",
+        "lender": "㈜국민은행",
+        "maturity": "2028-06-05",
+        "rate_text": "91일 CD금리(10일 산술평균) + 1.20%",
+        "rate": null,
+        "rate_type": "변동",
+        "amount": 80000000000,
+        "fx": false
+      },
+      {
+        "kind": "선순위 차입금 2년물변동금리",
+        "lender": "㈜부산은행",
+        "maturity": "2028-06-05",
+        "rate_text": "91일 CD금리(10일 산술평균) + 1.20%",
+        "rate": null,
+        "rate_type": "변동",
+        "amount": 40000000000,
+        "fx": false
       }
     ],
-    "nominal": 808100000000,
-    "adjustments": -4680221000,
-    "reclassifications": 0,
-    "bs_total": 803419778907,
-    "diff": 93,
+    "nominal": 1168100000000,
+    "adjustments": -4066992000,
+    "reclassifications": -560625946000,
+    "bs_total": 1164033007668,
+    "diff": 332,
     "match": "일치",
-    "fixed_share": 0.3093676525182527,
-    "avg_rate": 3.36084,
+    "fixed_share": 0.3509973461176269,
+    "avg_rate": 3.9255853658536584,
     "skipped": [],
     "warn": []
   },
@@ -4380,45 +4420,45 @@
   },
   "357430": {
     "name": "마스턴프리미어리츠",
-    "rcept_no": "20260618000369",
+    "rcept_no": "20261222000662",
     "basis": "CFS",
-    "doc": "20260618000369_00761.xml",
+    "doc": "20261222000662_00761.xml",
     "unit": "천원",
-    "end": "2026-03-31",
+    "end": "2026-09-30",
     "tables": [
-      64,
-      66
+      57,
+      59
     ],
     "loans": [
       {
         "kind": "단기차입금",
         "lender": "마스턴투자운용(주)",
-        "maturity": "2026-07-30",
-        "rate_text": "5.39%",
-        "rate": 5.39,
+        "maturity": "2027-07-30",
+        "rate_text": "5.52%",
+        "rate": 5.52,
         "rate_type": "고정",
         "amount": 4500000000,
         "fx": false
       },
       {
-        "kind": "장기차입금",
+        "kind": "유동성장기차입금",
         "lender": "Landesbank Hessen-Thuringen Girozentrale",
         "maturity": "2027-04-22",
         "rate_text": "3M EURIBOR+1.1%",
         "rate": null,
         "rate_type": "변동",
-        "amount": 40391854000,
+        "amount": 35792489000,
         "fx": true
       }
     ],
-    "nominal": 44891854000,
+    "nominal": 40292489000,
     "adjustments": 0,
     "reclassifications": 0,
-    "bs_total": 44891854425,
-    "diff": -425,
+    "bs_total": 40292488875,
+    "diff": 125,
     "match": "일치",
-    "fixed_share": 0.10024090339418817,
-    "avg_rate": 5.39,
+    "fixed_share": 0.11168334624351452,
+    "avg_rate": 5.52,
     "skipped": [],
     "warn": []
   }
