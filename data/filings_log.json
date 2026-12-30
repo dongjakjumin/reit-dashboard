@@ -248,7 +248,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -402,7 +402,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -424,7 +424,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -446,7 +446,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -476,7 +476,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -498,7 +498,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -520,7 +520,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -542,7 +542,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -564,7 +564,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -586,7 +586,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-21",
@@ -640,7 +640,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-11-24",
@@ -866,7 +866,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-07",
@@ -932,7 +932,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-15",
@@ -966,7 +966,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-15",
@@ -1107,7 +1107,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11993": {
   "id": 11993,
@@ -1133,7 +1135,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11992": {
   "id": 11992,
@@ -1159,7 +1163,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11991": {
   "id": 11991,
@@ -1185,7 +1191,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11990": {
   "id": 11990,
@@ -1211,7 +1219,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11989": {
   "id": 11989,
@@ -1237,7 +1247,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11988": {
   "id": 11988,
@@ -1263,7 +1275,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11987": {
   "id": 11987,
@@ -1289,7 +1303,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11986": {
   "id": 11986,
@@ -1315,7 +1331,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11985": {
   "id": 11985,
@@ -1341,7 +1359,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11983": {
   "id": 11983,
@@ -1367,7 +1387,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11982": {
   "id": 11982,
@@ -1393,7 +1415,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11981": {
   "id": 11981,
@@ -1419,7 +1443,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11980": {
   "id": 11980,
@@ -1445,7 +1471,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11979": {
   "id": 11979,
@@ -1471,7 +1499,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11978": {
   "id": 11978,
@@ -1497,7 +1527,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11977": {
   "id": 11977,
@@ -1523,7 +1555,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11976": {
   "id": 11976,
@@ -1549,7 +1583,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11975": {
   "id": 11975,
@@ -1575,7 +1611,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11974": {
   "id": 11974,
@@ -1601,7 +1639,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11973": {
   "id": 11973,
@@ -1627,7 +1667,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "11971": {
   "id": 11971,
@@ -1653,7 +1695,9 @@
     "검토완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-30",
+  "result_kind": null,
+  "result_date": null
  },
  "12000": {
   "id": 12000,
@@ -1662,13 +1706,13 @@
   "req_type": "영업등록",
   "name": "주식회사 한강제이호기업구조조정부동산투자회사",
   "applicant": "한강에셋자산운용주식회사",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "제주애월 미분양CR리츠",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-22",
@@ -1681,6 +1725,10 @@
    [
     "2026-12-28",
     "보완요청"
+   ],
+   [
+    "2026-12-30",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -1698,7 +1746,7 @@
   "founding_capital": 9200000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-28",
@@ -1720,7 +1768,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-28",
@@ -1742,7 +1790,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-28",
@@ -1764,7 +1812,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-28",
@@ -1786,7 +1834,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-29",
+  "last_seen": "2026-12-30",
   "status_history": [
    [
     "2026-12-29",
