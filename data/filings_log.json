@@ -248,7 +248,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -402,7 +402,7 @@
   "founding_capital": 750000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -424,7 +424,7 @@
   "founding_capital": 4580000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -446,7 +446,7 @@
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -476,7 +476,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -498,7 +498,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -520,7 +520,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -542,7 +542,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -564,7 +564,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -586,7 +586,7 @@
   "founding_capital": 300000000,
   "public_duty": "",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-21",
@@ -640,7 +640,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-11-24",
@@ -866,7 +866,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-07",
@@ -932,7 +932,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-15",
@@ -960,13 +960,13 @@
   "req_type": "영업인가",
   "name": "㈜코크렙제83호위탁관리부동산투자회사",
   "applicant": "(주)코람코자산신탁",
-  "status": "보완완료",
+  "status": "보완요청",
   "project_name": "여의도 ABL타워 실물 매입",
   "biz_type": "매입(일반)",
   "founding_capital": 300000000,
   "public_duty": "Y",
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-15",
@@ -995,6 +995,10 @@
    [
     "2026-12-29",
     "보완완료"
+   ],
+   [
+    "2026-12-31",
+    "보완요청"
    ]
   ],
   "gone_on": null
@@ -1731,7 +1735,9 @@
     "보완완료"
    ]
   ],
-  "gone_on": null
+  "gone_on": "2026-12-31",
+  "result_kind": "등록",
+  "result_date": "2026-12-30"
  },
  "12011": {
   "id": 12011,
@@ -1740,17 +1746,21 @@
   "req_type": "프로젝트리츠 설립신고",
   "name": "주식회사 리딩에이아이디씨개발 제1호 위탁관리부동산투자회사",
   "applicant": "리딩자산운용 주식회사",
-  "status": "보완요청",
+  "status": "보완완료",
   "project_name": "동탄 여울동 데이터센터 개발",
   "biz_type": "개발",
   "founding_capital": 9200000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-28",
     "보완요청"
+   ],
+   [
+    "2026-12-31",
+    "보완완료"
    ]
   ],
   "gone_on": null
@@ -1768,7 +1778,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-28",
@@ -1790,7 +1800,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-28",
@@ -1812,7 +1822,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-28",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-28",
@@ -1834,7 +1844,7 @@
   "founding_capital": 300000000,
   "public_duty": "N",
   "first_seen": "2026-12-29",
-  "last_seen": "2026-12-30",
+  "last_seen": "2026-12-31",
   "status_history": [
    [
     "2026-12-29",
